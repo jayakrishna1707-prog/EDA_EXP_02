@@ -32,8 +32,8 @@ Step 12: Generate Summary Report
 
 **Program**
 ```
-Name: Amruthavarshini Gopal
-Register Number: 212223230013
+Name: Sri Jayakrishna E
+Register Number: 212225240158
 import pandas as pd
 ##1) Load and Explore the Dataset
 df=pd.read_csv("https://raw.githubusercontent.com/allenkong221/netflix-titles-dataset/main/netflix_titles.csv")
